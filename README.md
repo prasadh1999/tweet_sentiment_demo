@@ -91,4 +91,4 @@ To use a larger dataset (e.g., from Kaggle):
 2.  Replace `data/sample_tweets.csv` with your new dataset.
 3.  Make sure your CSV has a 'tweet' column with the tweet text and a 'label' column with the sentiment (0 for negative, 1 for positive).
 4.  Update the `train_model` function in `src/train.py` if your column names are different.
-5.  Retrain the model using `python src/train.py`.
+5.  Retrain the model using `python src/train.py`. 
